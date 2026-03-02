@@ -1,0 +1,9 @@
+*.sketch
+*.fig
+AGENTS.md
+CLAUDE.md
+style-guide.md
+preview.jpg
+*.xd
+.DS_Store
+.prettierignore
